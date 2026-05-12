@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="43dp"
+            app:srcCompat="@drawable/_3037200" />
+
+        <!-- NAMA -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="FORM PEMESANAN"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Pelanggan" />
+
+        <!-- HP -->
+
+        <EditText
+            android:id="@+id/etHp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nomor HP"
+            android:inputType="phone"
+            android:layout_marginTop="10dp" />
+
+        <!-- MENU -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pilih Menu"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <!-- MIE -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MIE"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp" />
+
+        <CheckBox
+            android:id="@+id/cbMieGacoan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mie Gacoan" />
+
+        <CheckBox
+            android:id="@+id/cbMieHompimpa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mie Hompimpa" />
+
+        <CheckBox
+            android:id="@+id/cbMieSuit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mie Suit" />
+
+        <!-- DIMSUM -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DIMSUM"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp" />
+
+        <CheckBox
+            android:id="@+id/cbPangsit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pangsit Goreng" />
+
+        <CheckBox
+            android:id="@+id/cbLumpia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lumpia Udang" />
+
+        <CheckBox
+            android:id="@+id/cbUdangKeju"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Udang Keju" />
+
+        <CheckBox
+            android:id="@+id/cbUdangRambutan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Udang Rambutan" />
+
+        <!-- MINUMAN -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MINUMAN"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp" />
+
+        <CheckBox
+            android:id="@+id/cbGobak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Es Gobak Sodor" />
+
+        <CheckBox
+            android:id="@+id/cbTea"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tea" />
+
+        <CheckBox
+            android:id="@+id/cbLemon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lemon Tea" />
+
+        <CheckBox
+            android:id="@+id/cbMilo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Milo" />
+
+        <CheckBox
+            android:id="@+id/cbAir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Air Mineral" />
+
+        <!-- LEVEL -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Level Pedas"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <RadioGroup
+            android:id="@+id/rgLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rb1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Level 1" />
+
+            <RadioButton
+                android:id="@+id/rb2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Level 2" />
+
+            <RadioButton
+                android:id="@+id/rb3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Level 3" />
+
+        </RadioGroup>
+
+        <!-- TOPPING -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tambahan Topping"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <CheckBox
+            android:id="@+id/cbBakso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bakso" />
+
+        <CheckBox
+            android:id="@+id/cbKeju"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keju" />
+
+        <!-- BUTTON -->
+
+        <Button
+            android:id="@+id/btnPesan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pesan Sekarang"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
